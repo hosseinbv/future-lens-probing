@@ -1,0 +1,10 @@
+# Qwen3 needs transformers >= 4.51
+torch>=2.3
+transformers>=4.51.0
+datasets>=2.19
+accelerate>=0.30
+numpy
+matplotlib
+tqdm
+# Optional but strongly recommended for 32k+ context (much lower memory / faster):
+flash-attn>=2.5

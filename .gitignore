@@ -1,0 +1,13 @@
+# Trained probe weights are large (~10 GB) — regenerate with train_probes.py
+probes/
+*.pt
+
+# logs / scratch
+*.log
+*.output
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
